@@ -1,0 +1,17 @@
+{
+  "name": "notification_app_be",
+  "version": "1.0.0",
+  "description": "Campus notification platform backend - Stage 6 Priority Inbox",
+  "type": "module",
+  "main": "priority_inbox.js",
+  "scripts": {
+    "start": "node priority_inbox.js",
+    "top10": "node priority_inbox.js 10",
+    "top15": "node priority_inbox.js 15",
+    "top20": "node priority_inbox.js 20"
+  },
+  "dependencies": {
+    "axios": "^1.17.0",
+    "dotenv": "^17.4.2"
+  }
+}
